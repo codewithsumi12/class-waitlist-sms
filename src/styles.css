@@ -725,3 +725,67 @@ a.logout {
   justify-content: space-between;
   align-items: center;
 }
+
+/* ---------- Teal theme (distinct from ticket project) ---------- */
+body {
+  background:
+    radial-gradient(800px 400px at 90% -60px, #bfe8dd 0%, transparent 60%),
+    radial-gradient(650px 360px at -10% 110%, #f3e5c8 0%, transparent 55%),
+    #f7f3ea;
+  font-family: 'Trebuchet MS', 'Segoe UI', Arial, sans-serif;
+}
+
+.topbar {
+  background: linear-gradient(120deg, #063f38 0%, #0a6b5c 60%, #0e8a73 100%);
+  box-shadow: 0 4px 18px rgba(6, 63, 56, 0.35);
+}
+
+.brand-mark {
+  background: linear-gradient(145deg, #ffd98a, #f2b84b);
+  color: #063f38;
+  border-radius: 50%;
+}
+
+.topbar-meta strong { color: #ffe9b8; }
+.topbar-meta { color: #bfe8dd; }
+
+.stat::before { background: linear-gradient(180deg, #0a6b5c, #f2b84b); }
+.stat strong { color: #063f38; }
+
+.panel {
+  border-radius: 20px;
+  border: 1px solid #e6ddc9;
+}
+
+.panel-head h2 { color: #063f38; }
+
+input, select {
+  border-radius: 12px;
+  border-color: #cfd8d2;
+  background: #fffdf7;
+}
+
+input:focus, select:focus, button:focus, a:focus {
+  outline-color: #0a6b5c;
+}
+
+.primary {
+  background: linear-gradient(120deg, #0a6b5c, #0e8a73);
+  border-radius: 999px;
+  box-shadow: 0 8px 20px rgba(10, 107, 92, 0.3);
+}
+
+.primary:hover:not(:disabled) {
+  background: linear-gradient(120deg, #0e8a73, #12a387);
+}
+
+.badge { background: #0a6b5c; }
+.class-card { border-radius: 16px; border-color: #e6ddc9; background: #fffdf7; }
+.class-head strong { color: #063f38; }
+.desk-list button { background: #0a6b5c; border-radius: 999px; }
+.desk-list li { border-radius: 14px; background: #fff; }
+.sms-list li { border-left-color: #f2b84b; background: #fdf6e3; }
+.spinner { border-top-color: #0a6b5c; }
+.toast { background: #063f38; }
+.logout { border-color: #7fc9b8; }
+.logout:hover { background: rgba(255,255,255,0.15); }
