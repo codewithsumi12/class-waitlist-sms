@@ -911,3 +911,13 @@ input:focus, select:focus, button:focus, a:focus {
     flex-wrap: wrap;
   }
 }
+
+.shell .footer {
+  grid-column: 2;
+}
+
+@media (max-width: 900px) {
+  .shell .footer {
+    grid-column: 1;
+  }
+}
