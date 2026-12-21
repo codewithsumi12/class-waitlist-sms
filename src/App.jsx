@@ -417,7 +417,8 @@ export default function App() {
 
       {toast && <div className="toast" role="status" aria-live="polite">{toast}</div>}
       <footer className="footer">
-        <p>Class Waitlist SMS Notification Job · Twilio Mock · Internal tool</p>
+        <p>Class Waitlist SMS Notification Job · Twilio Mock</p>
+        <p>Built by <strong>Suman Kumar Paswan</strong> · Software Trainee @ Prodesk IT</p>
       </footer>
     </div>
   );
