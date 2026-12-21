@@ -921,3 +921,38 @@ input:focus, select:focus, button:focus, a:focus {
     grid-column: 1;
   }
 }
+
+/* ---------- Professional typography & polish ---------- */
+body {
+  font-family: 'Inter', -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, .stat strong, .side-stats strong {
+  letter-spacing: -0.02em;
+}
+
+.sidebar h1 { font-size: 28px; font-weight: 800; }
+.panel-head h2 { font-size: 17px; font-weight: 700; }
+label { font-size: 13px; font-weight: 600; color: #33413c; }
+input, select { font-family: inherit; font-size: 14.5px; }
+button { font-family: inherit; }
+.primary { font-size: 15px; letter-spacing: 0.01em; }
+.muted { font-size: 13.5px; }
+.class-head strong { font-size: 16px; }
+.desk-list li div strong { font-size: 14.5px; }
+
+.content { padding: 32px; }
+.layout { gap: 24px; grid-template-columns: 400px 1fr; }
+.panel { padding: 28px; box-shadow: 0 6px 24px rgba(6, 63, 56, 0.07); }
+.panel-head { margin-bottom: 8px; }
+.class-card { padding: 20px 24px; }
+.footer { padding: 24px 32px; font-size: 13px; }
+
+@media (max-width: 900px) {
+  .content { padding: 20px 16px; }
+  .layout { grid-template-columns: 1fr; }
+  .panel { padding: 22px; }
+}
