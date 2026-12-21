@@ -204,31 +204,32 @@ export default function App() {
   }
 
   return (
-    <div className="page">
-      <header className="topbar">
-        <div className="brand">
-          <div className="brand-mark" aria-hidden="true">SMS</div>
-          <div>
-            <h1>Class Waitlist SMS Notification</h1>
-            <p>Waitlist management with automatic SMS alerts</p>
-          </div>
+    <div className="shell">
+      <aside className="sidebar">
+        <div className="brand-mark big" aria-hidden="true">SMS</div>
+        <h1>Class Waitlist</h1>
+        <p className="side-sub">SMS Notification Job</p>
+        <nav className="side-nav" aria-label="Sections">
+          <a href="#classes-heading">Classes &amp; Waitlists</a>
+          <a href="#sms-heading">SMS Log</a>
+          <a href="#class-heading">Add Class</a>
+          <a href="#student-heading">Add Student</a>
+        </nav>
+        <div className="side-stats">
+          <div><strong>{classes.length}</strong><span>Classes</span></div>
+          <div><strong>{enrolledCount}</strong><span>Enrolled</span></div>
+          <div><strong>{waitlistCount}</strong><span>Waitlisted</span></div>
         </div>
-        <div className="topbar-meta">
+        <div className="side-user">
           <strong>{user.email}</strong>
-          Internal tool · Staff only
+          <span>Staff account</span>
           <button type="button" className="logout" onClick={() => signOut(auth)}>
             Logout
           </button>
         </div>
-      </header>
+      </aside>
 
-      <main className="content">
-        <section className="stats" aria-label="Summary">
-          <div className="stat"><span>Classes</span><strong>{classes.length}</strong></div>
-          <div className="stat"><span>Enrolled</span><strong>{enrolledCount}</strong></div>
-          <div className="stat"><span>Waitlisted</span><strong>{waitlistCount}</strong></div>
-        </section>
-
+      <main className="content main-area">
         <div className="layout">
           <div>
             <section className="panel" aria-labelledby="class-heading">

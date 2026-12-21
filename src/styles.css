@@ -789,3 +789,125 @@ input:focus, select:focus, button:focus, a:focus {
 .toast { background: #063f38; }
 .logout { border-color: #7fc9b8; }
 .logout:hover { background: rgba(255,255,255,0.15); }
+
+/* ---------- Sidebar layout ---------- */
+.shell {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  min-height: 100vh;
+}
+
+.sidebar {
+  background: linear-gradient(180deg, #063f38 0%, #0a6b5c 70%, #0e8a73 100%);
+  color: #eafff8;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+}
+
+.brand-mark.big {
+  width: 72px;
+  height: 72px;
+  font-size: 20px;
+}
+
+.sidebar h1 {
+  margin: 0;
+  font-size: 30px;
+  line-height: 1.15;
+}
+
+.side-sub {
+  margin: 0;
+  color: #bfe8dd;
+  font-size: 15px;
+}
+
+.side-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.side-nav a {
+  color: #eafff8;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 12px 16px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.side-nav a:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.side-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.side-stats div {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 14px;
+  padding: 12px 8px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.side-stats strong {
+  font-size: 24px;
+  color: #ffe9b8;
+}
+
+.side-stats span {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #bfe8dd;
+}
+
+.side-user {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 13px;
+  word-break: break-all;
+}
+
+.side-user span {
+  color: #bfe8dd;
+}
+
+.side-user .logout {
+  margin: 12px 0 0;
+  align-self: flex-start;
+}
+
+.main-area {
+  max-width: none;
+  margin: 0;
+}
+
+@media (max-width: 900px) {
+  .shell {
+    grid-template-columns: 1fr;
+  }
+  .sidebar {
+    position: static;
+    height: auto;
+  }
+  .side-nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+}
